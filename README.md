@@ -4,7 +4,7 @@ My name is Renjiro Mulyawisesa
 
 ## About me
 
-📚 I'm currently learning Machine Learning, Data Analytics, & FastAPI backend development  
+📚 I'm currently learning Machine Learning, Data Analytics
 🎯 Goals: Building end-to-end AI/ML & Data portfolio projects and landing a Data Analyst / ML Engineer role  
 🎲 Fun fact: I love pairing coding sessions with philosophy books, cinematic video editing, and a plate of rendang  
 

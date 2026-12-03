@@ -4,7 +4,6 @@ My name is Renjiro Mulyawisesa
 
 ## About me
 
-✨ Creating bugs since 2024 (from electronics circuits to Machine Learning pipelines)  
 📚 I'm currently learning Machine Learning, Data Analytics, & FastAPI backend development  
 🎯 Goals: Building end-to-end AI/ML & Data portfolio projects and landing a Data Analyst / ML Engineer role  
 🎲 Fun fact: I love pairing coding sessions with philosophy books, cinematic video editing, and a plate of rendang  
